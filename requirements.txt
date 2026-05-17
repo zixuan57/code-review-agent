@@ -1,0 +1,24 @@
+# Web 框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# HTTP 客户端
+aiohttp>=3.9.0
+
+# OpenAI API
+openai>=1.0.0
+
+# 数据处理
+numpy>=1.24.0
+
+# 数据库
+sqlite3-python
+
+# 环境变量
+python-dotenv>=1.0.0
+
+# 开发工具
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
